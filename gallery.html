@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Favorite Travel Destination</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+  <style>
+  html {
+    scroll-behavior: smooth;
+  }
+
+  h1 {
+    text-align: center;
+  }
+
+  /* Grid layout for 6 photos on one screen */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 photos per row */
+    gap: 15px;
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  figcaption {
+    text-align: center;
+    font-style: italic;
+    color: #555;
+    margin-top: 5px;
+  }
+
+  .back-link {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    text-decoration: none;
+    color: #4b0082; /* purple tone */
+    font-weight: bold;
+  }
+
+  .back-link:hover {
+    text-decoration: underline;
+  }
+
+  a[href="#top"] {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #4b0082;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  a[href="#top"]:hover {
+    text-decoration: underline;
+  }
+  </style>
+</head>
+
+<body>
+  <a id="top"></a>
+  <a href="index.html" class="back-link">Back to Home</a>
+
+  <h1>Carmel‑by‑the‑Sea Photo Gallery</h1>  
+
+  <div class="gallery">
+    <figure>
+      <img src="galleries/GoogleMap.png" alt="Map of Carmel-by-the-Sea">
+      <figcaption><strong>Map of Carmel-by-the-Sea</strong></figcaption>
+    </figure>
+
+    <figure>
+      <img src="galleries/CarmelTreeBeachView.jpg" alt="Carmel Beach View">
+      <figcaption><strong>Carmel Beach View</strong></figcaption>
+    </figure>
+
+    <figure>
+      <img src="galleries/PebbleBeachGolfClub.jpg" alt="Pebble Beach Golf Club View">
+      <figcaption><strong>Pebble Beach Golf Club View</strong></figcaption>
+    </figure>
+
+    <figure>
+      <img src="galleries/CarmelOceanView.jpg" alt="Carmel Ocean View">
+      <figcaption><strong>Carmel Ocean View</strong></figcaption>
+    </figure>
+
+    <figure>
+      <img src="galleries/CarmelBySeView.jpg" alt="Carmel by the Sea">
+      <figcaption><strong>Carmel by the Sea</strong></figcaption>
+    </figure>
+
+    <figure>
+      <img src="galleries/DowntownCarmelSunset.jpg" alt="Downtown Carmel Sunset Scene">
+      <figcaption><strong>Downtown Carmel Sunset Scene</strong></figcaption>
+    </figure>
+  </div>
+
+  <p><a href="#top">Back to Top</a></p>
+</body>
+</html>

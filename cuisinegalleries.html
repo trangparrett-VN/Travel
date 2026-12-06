@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Favorite Travel Destination</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+  <style>
+  html {
+    scroll-behavior: smooth;
+  }
+
+  h1 {
+    text-align: center;
+  }
+
+  /* Grid layout for 6 photos on one screen */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 photos per row */
+    gap: 15px;
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  figcaption {
+    text-align: center;
+    font-style: italic;
+    color: #555;
+    margin-top: 5px;
+  }
+
+  .back-link {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    text-decoration: none;
+    color: #4b0082; /* purple tone */
+    font-weight: bold;
+  }
+
+  .back-link:hover {
+    text-decoration: underline;
+  }
+
+  a[href="#top"] {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #4b0082;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  a[href="#top"]:hover {
+    text-decoration: underline;
+  }
+  </style>
+
+</head>
+
+<body>
+  <a id="top"></a>
+
+  <a href="index.html" class="back-link">Back to Home</a>
+
+  <h1>Carmel‑by‑the‑Sea Cuisine Photo Gallery</h1>  
+
+  <div class="gallery">
+
+    <figure>
+      <img src="galleries/Lobster.jpg" alt="Fresh Lobster Cuisine">
+      <figcaption><strong>Fresh Lobster Cuisine</strong></figcaption>
+    </figure>
+
+    <figure>
+      <img src="galleries/SeafoodandSteak.jpg" alt="Seafood and Steak Cuisine">
+      <figcaption><strong>Seafood and Steak Cuisine</strong></figcaption>
+    </figure>
+
+    <figure>
+      <img src="galleries/CalifornianSeafood.jpg" alt="Fresh Californian Seafood">
+      <figcaption><strong>Fresh Californian Seafood</strong></figcaption>
+    </figure>
+
+    <figure>
+      <img src="galleries/AwardWinningItalianCuisine.jpg" alt="Award Winning Italian Cuisine">
+      <figcaption><strong>Award Winning Italian Cuisine</strong></figcaption>
+    </figure>
+
+    <figure>
+      <img src="galleries/CatchCarmelsFish.jpg" alt="Fresh Catch Carmel's Fish">
+      <figcaption><strong>Fresh Catch Carmel's Fish</strong></figcaption>
+    </figure>
+
+    <figure>
+      <img src="galleries/Bar_LoungeNorthAmerican.jpg" alt="Bar/ Lounge North American">
+      <figcaption><strong>Bar/ Lounge North American</strong></figcaption>
+    </figure>
+
+  </div>
+
+  <p><a href="#top">Back to Top</a></p>
+
+</body>
+</html>
